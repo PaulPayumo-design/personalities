@@ -125,7 +125,7 @@ function App() {
 	const [expanded, setExpanded] = useState(false);
 	const person = personalities[index];
 
-	const heading = 'NBA Finals MVPs (2015–2024)';
+	const heading = 'UFC Heavyweight Champions (2016–2025)';
 	const identification = {
 		fullName: 'Justine Paul S. Payumo',
 		subject: 'Software Development',
